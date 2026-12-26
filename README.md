@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/guptanike/Leetcode_Questions/tree/master/0131-palindrome-partitioning) |
 | [0647-palindromic-substrings](https://github.com/guptanike/Leetcode_Questions/tree/master/0647-palindromic-substrings) |
 | [1844-replace-all-digits-with-characters](https://github.com/guptanike/Leetcode_Questions/tree/master/1844-replace-all-digits-with-characters) |
+| [2390-removing-stars-from-a-string](https://github.com/guptanike/Leetcode_Questions/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/guptanike/Leetcode_Questions/tree/master/2409-count-days-spent-together) |
 ## Sliding Window
 |  |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/guptanike/Leetcode_Questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/guptanike/Leetcode_Questions/tree/master/0085-maximal-rectangle) |
 | [0234-palindrome-linked-list](https://github.com/guptanike/Leetcode_Questions/tree/master/0234-palindrome-linked-list) |
+| [2390-removing-stars-from-a-string](https://github.com/guptanike/Leetcode_Questions/tree/master/2390-removing-stars-from-a-string) |
 ## String Matching
 |  |
 | ------- |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/guptanike/Leetcode_Questions/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/guptanike/Leetcode_Questions/tree/master/0054-spiral-matrix) |
+| [2390-removing-stars-from-a-string](https://github.com/guptanike/Leetcode_Questions/tree/master/2390-removing-stars-from-a-string) |
 ## Recursion
 |  |
 | ------- |
