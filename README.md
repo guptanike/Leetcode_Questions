@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/guptanike/Leetcode_Questions/tree/master/0057-insert-interval) |
 | [0084-largest-rectangle-in-histogram](https://github.com/guptanike/Leetcode_Questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/guptanike/Leetcode_Questions/tree/master/0085-maximal-rectangle) |
+| [0303-range-sum-query-immutable](https://github.com/guptanike/Leetcode_Questions/tree/master/0303-range-sum-query-immutable) |
 ## Hash Table
 |  |
 | ------- |
@@ -252,4 +253,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/guptanike/Leetcode_Questions/tree/master/0141-linked-list-cycle) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/guptanike/Leetcode_Questions/tree/master/0303-range-sum-query-immutable) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/guptanike/Leetcode_Questions/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
