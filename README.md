@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/guptanike/Leetcode_Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/guptanike/Leetcode_Questions/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/guptanike/Leetcode_Questions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/guptanike/Leetcode_Questions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 ## Hash Table
 |  |
 | ------- |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/guptanike/Leetcode_Questions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/guptanike/Leetcode_Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/guptanike/Leetcode_Questions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/guptanike/Leetcode_Questions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 ## String
 |  |
 | ------- |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/guptanike/Leetcode_Questions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/guptanike/Leetcode_Questions/tree/master/0054-spiral-matrix) |
 | [0085-maximal-rectangle](https://github.com/guptanike/Leetcode_Questions/tree/master/0085-maximal-rectangle) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/guptanike/Leetcode_Questions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 ## Dancing Links
 |  |
 | ------- |
@@ -275,4 +278,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/guptanike/Leetcode_Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/guptanike/Leetcode_Questions/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/guptanike/Leetcode_Questions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/guptanike/Leetcode_Questions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 <!---LeetCode Topics End-->
