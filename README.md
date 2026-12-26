@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/guptanike/Leetcode_Questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/guptanike/Leetcode_Questions/tree/master/0085-maximal-rectangle) |
 | [0303-range-sum-query-immutable](https://github.com/guptanike/Leetcode_Questions/tree/master/0303-range-sum-query-immutable) |
+| [0525-contiguous-array](https://github.com/guptanike/Leetcode_Questions/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/guptanike/Leetcode_Questions/tree/master/0724-find-pivot-index) |
 ## Hash Table
 |  |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/guptanike/Leetcode_Questions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/guptanike/Leetcode_Questions/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/guptanike/Leetcode_Questions/tree/master/0141-linked-list-cycle) |
+| [0525-contiguous-array](https://github.com/guptanike/Leetcode_Questions/tree/master/0525-contiguous-array) |
 ## String
 |  |
 | ------- |
@@ -265,5 +267,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/guptanike/Leetcode_Questions/tree/master/0303-range-sum-query-immutable) |
+| [0525-contiguous-array](https://github.com/guptanike/Leetcode_Questions/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/guptanike/Leetcode_Questions/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
