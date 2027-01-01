@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/guptanike/Leetcode_Questions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/guptanike/Leetcode_Questions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/guptanike/Leetcode_Questions/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/guptanike/Leetcode_Questions/tree/master/0278-first-bad-version) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -279,4 +280,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/guptanike/Leetcode_Questions/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/guptanike/Leetcode_Questions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/guptanike/Leetcode_Questions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/guptanike/Leetcode_Questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
