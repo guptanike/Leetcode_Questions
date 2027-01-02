@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/guptanike/Leetcode_Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/guptanike/Leetcode_Questions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/guptanike/Leetcode_Questions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+| [1796-second-largest-digit-in-a-string](https://github.com/guptanike/Leetcode_Questions/tree/master/1796-second-largest-digit-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/guptanike/Leetcode_Questions/tree/master/0058-length-of-last-word) |
 | [0131-palindrome-partitioning](https://github.com/guptanike/Leetcode_Questions/tree/master/0131-palindrome-partitioning) |
 | [0647-palindromic-substrings](https://github.com/guptanike/Leetcode_Questions/tree/master/0647-palindromic-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/guptanike/Leetcode_Questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/guptanike/Leetcode_Questions/tree/master/1844-replace-all-digits-with-characters) |
 | [2390-removing-stars-from-a-string](https://github.com/guptanike/Leetcode_Questions/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/guptanike/Leetcode_Questions/tree/master/2409-count-days-spent-together) |
